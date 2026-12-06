@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Five mantras",
+    "description": "Adds a row of five prompt capsules above the message composer. 复述确认, 反向采访, 借脑破局 and 要证据 append an instruction to the end of the current draft; 狂想级 appends its instruction and submits immediately. The capsule texts follow Lauren Tan's (@poteto) own published prompt guidance rather than a rewrite of it, and each capsule names its source in its tooltip. The row shares the composer card's geometry and occupies its own space above the input, so it never covers the composer, and it follows the light or dark theme. Appending rewrites the whole draft through the composer's public draft API, so inline @-references and selected-text quotes flatten to plain text and the caret moves to the end. Submitting uses the composer's public submit action: while a reply is streaming it queues the message for the next turn instead of steering, and unlike the Send button it does not wait for pending uploads. All capsules are disabled while a message is being sent or a command is being claimed.",
+    "detail": "docs/DETAIL.md"
+  }
+}
